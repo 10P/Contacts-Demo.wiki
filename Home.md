@@ -1,3 +1,1 @@
-Contacts-Demo App
-
-Swift development
+Contacts-App wiki
